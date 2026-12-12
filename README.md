@@ -6,6 +6,10 @@ A free, read-only remote [Model Context Protocol](https://modelcontextprotocol.i
 - **Authentication:** none
 - **Official MCP Registry:** `net.evlease/ev-lease-offers`
 - **Website:** [evlease.net](https://evlease.net)
+- **Local install (stdio):** `npx -y github:founden-bot/evlease-mcp`
+- **Glama:** [glama.ai/mcp/connectors/net.evlease/ev-lease-offers](https://glama.ai/mcp/connectors/net.evlease/ev-lease-offers)
+
+[![EVLease.net MCP server on Glama](https://glama.ai/mcp/connectors/net.evlease/ev-lease-offers/badges/score.svg)](https://glama.ai/mcp/connectors/net.evlease/ev-lease-offers)
 
 The data behind it is the same catalog [EVLease.net](https://evlease.net) shows: about 1,000 offers across 100 EV models from 180+ providers in the UK, US, Netherlands, Germany, France, Belgium, Norway, Sweden, Denmark, Spain, Italy, Austria, Switzerland and Ireland. Every price is given as an effective monthly cost (the deposit spread over the term), with the date it was read.
 
@@ -43,14 +47,24 @@ Each answer links to the matching page on evlease.net, where the offer and its p
 }
 ```
 
-**Clients that only speak stdio:**
+**Run it locally over stdio** (Claude Desktop, Cursor, Windsurf, Zed or any client that starts a command; needs Node.js 18 or later):
 
 ```json
 {
   "mcpServers": {
-    "evlease": { "command": "npx", "args": ["-y", "mcp-remote", "https://evlease.net/api/mcp"] }
+    "evlease": { "command": "npx", "args": ["-y", "github:founden-bot/evlease-mcp"] }
   }
 }
+```
+
+The local server in this repository (`index.js`) offers the same three tools as the hosted one: it asks `https://evlease.net/api/mcp` for its tools and runs each call there, so it needs no key and never falls behind. Set `EVLEASE_MCP_URL` to point it at another copy of the endpoint.
+
+To run it from a clone:
+
+```bash
+git clone https://github.com/founden-bot/evlease-mcp && cd evlease-mcp
+npm install
+node index.js
 ```
 
 ## Try it
@@ -79,12 +93,16 @@ curl -s 'https://evlease.net/api/v1/sellers?country=NL'
 
 OpenAPI: `https://evlease.net/openapi.json`. Documentation: [evlease.net/developers](https://evlease.net/developers).
 
+## Glama
+
+The server is listed on Glama, where you can browse its tools, see its quality score and try it online with Glama's MCP Inspector before installing: [glama.ai/mcp/connectors/net.evlease/ev-lease-offers](https://glama.ai/mcp/connectors/net.evlease/ev-lease-offers).
+
 ## Notes
 
 - Read-only: the server never writes anything and needs no account.
 - Offers are as EVLease.net tracks them, with each offer's date in every answer. Check the provider's own page before you sign.
-- This repository documents the hosted server; the server itself runs at evlease.net.
+- `index.js` is the local stdio server; the hosted server runs at evlease.net.
 
 ## License
 
-The documentation in this repository is MIT licensed. Offer data is served by EVLease.net under CC BY 4.0: credit EVLease.net with a link to evlease.net.
+The code and documentation in this repository are MIT licensed. Offer data is served by EVLease.net under CC BY 4.0: credit EVLease.net with a link to evlease.net.
