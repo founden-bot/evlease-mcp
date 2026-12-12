@@ -68,12 +68,23 @@ Example questions an assistant answers with it:
 - "How is an electric company car taxed in Germany?"
 - "What does a 40A home EV charger cost in the US?"
 
+## Data API
+
+The same offers as plain JSON, with no key and CORS open to every origin:
+
+```bash
+curl -s 'https://evlease.net/api/v1/prices?country=UK&type=salary-sacrifice'
+curl -s 'https://evlease.net/api/v1/sellers?country=NL'
+```
+
+OpenAPI: `https://evlease.net/openapi.json`. Documentation: [evlease.net/developers](https://evlease.net/developers).
+
 ## Notes
 
 - Read-only: the server never writes anything and needs no account.
-- Prices come from each provider's offers as EVLease.net read them, with the read date in every answer. Check the provider's own page before you sign.
+- Offers are as EVLease.net tracks them, with each offer's date in every answer. Check the provider's own page before you sign.
 - This repository documents the hosted server; the server itself runs at evlease.net.
 
 ## License
 
-The documentation in this repository is MIT licensed. Offer data is served by EVLease.net.
+The documentation in this repository is MIT licensed. Offer data is served by EVLease.net under CC BY 4.0: credit EVLease.net with a link to evlease.net.
