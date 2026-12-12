@@ -3,8 +3,17 @@
   "name": "net.evlease/ev-lease-offers",
   "title": "EVLease.net: EV lease, salary sacrifice & charger offers",
   "description": "Live EV lease, UK salary sacrifice, EV loan and home charger offers in 14 countries",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://evlease.net",
+  "repository": {
+    "url": "https://github.com/founden-bot/evlease-mcp",
+    "source": "github",
+    "id": "1494039251"
+  },
+  "icons": [
+    { "src": "https://evlease.net/apple-icon", "mimeType": "image/png", "sizes": ["180x180"] },
+    { "src": "https://evlease.net/brand/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
