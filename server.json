@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.evlease/ev-lease-offers",
+  "title": "EVLease.net: EV lease, salary sacrifice & charger offers",
+  "description": "Live EV lease, UK salary sacrifice, EV loan and home charger offers in 14 countries",
+  "version": "1.1.0",
+  "websiteUrl": "https://evlease.net",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://evlease.net/api/mcp"
+    }
+  ]
+}
