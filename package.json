@@ -1,0 +1,15 @@
+{
+  "name": "evlease-mcp",
+  "version": "1.1.1",
+  "description": "MCP server for EV lease, UK salary sacrifice, EV loan and home charger offers in 14 countries, from EVLease.net. Runs locally over stdio and answers from EVLease.net's free public data.",
+  "type": "module",
+  "bin": { "evlease-mcp": "index.js" },
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE", "server.json"],
+  "engines": { "node": ">=18" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.32.2" },
+  "keywords": ["mcp", "model-context-protocol", "electric-vehicles", "ev", "car-leasing", "salary-sacrifice", "ev-charger"],
+  "homepage": "https://evlease.net/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/founden-bot/evlease-mcp.git" },
+  "license": "MIT"
+}
