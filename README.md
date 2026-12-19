@@ -20,6 +20,7 @@ The data behind it is the same catalog [EVLease.net](https://evlease.net) shows:
 | `search_ev_offers` | Offers ordered by lowest effective monthly cost | `country` (UK, US, NL, DE, FR, BE, NO, SE, DK, ES, IT, AT, CH, IE), `finance_type` (`business-lease`, `private-lease`, `salary-sacrifice`, `ev-loan`, `ev-charger`), `model` (e.g. `tesla model 3`), `max_monthly` (local currency), `limit` (1 to 25) |
 | `list_ev_models` | EV models with their lowest monthly price | `make`, `country`, `limit` (1 to 50) |
 | `get_ev_tax_rules` | A country's EV company-car tax rule (UK Benefit-in-Kind, Dutch bijtelling, German 0.25% rule, Belgian VAA and more) | `country` (required) |
+| `compare_nl_bijtelling_2026_2027` | Compare 2026 (18% <=EUR 30k) vs 2027 (20%) Dutch EV bijtelling & 5-year savings per model | `model` (optional slug or name, e.g. `kia-ev3`, `tesla-model-3`), `limit` (1 to 25) |
 
 Each answer links to the matching page on evlease.net, where the offer and its provider can be opened.
 
@@ -106,3 +107,16 @@ The server is listed on Glama, where you can browse its tools, see its quality s
 ## License
 
 The code and documentation in this repository are MIT licensed. Offer data is served by EVLease.net under CC BY 4.0: credit EVLease.net with a link to evlease.net.
+
+## v1.2.0 European Hubs, A2A Agent Card & Open Data (CC BY 4.0)
+
+- **A2A Agent Card:** `https://evlease.net/.well-known/agent-card.json`
+- **AI Catalog:** `https://evlease.net/.well-known/ai-catalog.json` · [`llms.txt`](https://evlease.net/llms.txt) · [`llms-full.txt`](https://evlease.net/llms-full.txt)
+- **Live CC BY 4.0 Datasets:**
+  - NL Bijtelling 2026 (18%) vs 2027 (20%): [`/data/nl-bijtelling-2026-2027.csv`](https://evlease.net/data/nl-bijtelling-2026-2027.csv) · [`/data/nl-bijtelling-2026-2027.json`](https://evlease.net/data/nl-bijtelling-2026-2027.json)
+  - European & UK Home EV Chargers: [`/data/eu-home-ev-chargers.csv`](https://evlease.net/data/eu-home-ev-chargers.csv)
+- **Native European Comparison Hubs Returned by MCP Tools:**
+  - Netherlands: [Bijtelling 2026/2027](https://evlease.net/nl/zakelijk-leasen/bijtelling-2026-2027) · [Voorraad 2026 (pre-Dec 31)](https://evlease.net/nl/zakelijk-leasen/voorraad-2026) · [Zakelijk Leasen](https://evlease.net/nl/zakelijk-leasen) · [Private Lease](https://evlease.net/nl/private-lease) · [Thuislaadpaal DLB](https://evlease.net/nl/thuislaadpaal/dynamische-load-balancing)
+  - United Kingdom: [Salary Sacrifice (4% BiK, 114 EVs)](https://evlease.net/uk/salary-sacrifice) · [Ohme vs zappi vs Easee](https://evlease.net/uk/ev-chargers/ohme-vs-zappi-vs-easee) · [Intelligent Octopus Go Chargers](https://evlease.net/ev-chargers/octopus-intelligent-go)
+  - Germany: [Elektroauto Leasing](https://evlease.net/de/elektroauto-leasing) · [0,25-%-Dienstwagenregel](https://evlease.net/de/elektroauto-leasing/0-25-prozent-regel) · [Wallbox PV-Überschussladen](https://evlease.net/de/wallbox/pv-ueberschussladen)
+  - Switzerland, Belgium & Norway: [CH Leasing](https://evlease.net/ch/elektroauto-leasing) · [BE Bedrijfswagen](https://evlease.net/be/elektrisch-leasen) · [NO Elbil MVA](https://evlease.net/no/elbil-leasing)
