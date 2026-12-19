@@ -120,3 +120,8 @@ The code and documentation in this repository are MIT licensed. Offer data is se
   - United Kingdom: [Salary Sacrifice (4% BiK, 114 EVs)](https://evlease.net/uk/salary-sacrifice) · [Ohme vs zappi vs Easee](https://evlease.net/uk/ev-chargers/ohme-vs-zappi-vs-easee) · [Intelligent Octopus Go Chargers](https://evlease.net/ev-chargers/octopus-intelligent-go)
   - Germany: [Elektroauto Leasing](https://evlease.net/de/elektroauto-leasing) · [0,25-%-Dienstwagenregel](https://evlease.net/de/elektroauto-leasing/0-25-prozent-regel) · [Wallbox PV-Überschussladen](https://evlease.net/de/wallbox/pv-ueberschussladen)
   - Switzerland, Belgium & Norway: [CH Leasing](https://evlease.net/ch/elektroauto-leasing) · [BE Bedrijfswagen](https://evlease.net/be/elektrisch-leasen) · [NO Elbil MVA](https://evlease.net/no/elbil-leasing)
+
+## v1.3.0 Tools (Added 2026-12-19)
+
+- `compare_eu_ev_tax_2027`: 13-country 2026 vs 2027 European & UK EV company-car, bijtelling, BiK, VAT, and corporate deductibility matrix paired with live lowest verified EV lease & charger deals (`https://evlease.net/eu-ev-tax-2027`).
+- `calculate_uk_bik_2027`: Exact HMRC UK EV BiK calculator for 2026/27 (4%), 2027/28 (5%), 2028/29 (7%), and 2029/30 (9%) plus HM Treasury's GBP 50,000 zero-emission VED Expensive Car Supplement 5-year saving (GBP 2,200 on GBP 40k-50k EVs).
