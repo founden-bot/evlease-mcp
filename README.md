@@ -17,10 +17,14 @@ The data behind it is the same catalog [EVLease.net](https://evlease.net) shows:
 
 | Tool | What it does | Arguments |
 |------|--------------|-----------|
+| `ev_without_home_charging` | For someone who parks on the street or in a shared garage: what the car they drive now costs a month, everything counted, against every electric lease open today charged at public prices, and a yes, close or no | `country` (required: NL, UK, DE, CH, US), `distance_per_year`, `distance_unit`, `current_car`, `price_per_kwh`, `charge_at`, `place` (a Dutch postcode, a US state, a German city, a Swiss canton) and more |
+| `check_lease_offer` | A lease offer someone was given: its real monthly cost, how it ranks among the open offers of its country and which cost less | `country`, the offer's monthly payment, term, distance and upfront payment |
 | `search_ev_offers` | Offers ordered by lowest effective monthly cost | `country` (UK, US, NL, DE, FR, BE, NO, SE, DK, ES, IT, AT, CH, IE), `finance_type` (`business-lease`, `private-lease`, `salary-sacrifice`, `ev-loan`, `ev-charger`), `model` (e.g. `tesla model 3`), `max_monthly` (local currency), `limit` (1 to 25) |
 | `list_ev_models` | EV models with their lowest monthly price | `make`, `country`, `limit` (1 to 50) |
 | `get_ev_tax_rules` | A country's EV company-car tax rule (UK Benefit-in-Kind, Dutch bijtelling, German 0.25% rule, Belgian VAA and more) | `country` (required) |
 | `compare_nl_bijtelling_2026_2027` | Compare 2026 (18% <=EUR 30k) vs 2027 (20%) Dutch EV bijtelling & 5-year savings per model | `model` (optional slug or name, e.g. `kia-ev3`, `tesla-model-3`), `limit` (1 to 25) |
+| `compare_eu_ev_tax_2027` | European and UK company car and lease tax for EVs, 2026 against 2027 | `country` |
+| `calculate_uk_bik_2027` | UK Benefit-in-Kind tax on an EV from its P11D price, 2026/27 to 2029/30 | `p11d_gbp`, `tax_band_percent` |
 
 Each answer links to the matching page on evlease.net, where the offer and its provider can be opened.
 
@@ -58,7 +62,7 @@ Each answer links to the matching page on evlease.net, where the offer and its p
 }
 ```
 
-The local server in this repository (`index.js`) offers the same three tools as the hosted one: it asks `https://evlease.net/api/mcp` for its tools and runs each call there, so it needs no key and never falls behind. Set `EVLEASE_MCP_URL` to point it at another copy of the endpoint.
+The local server in this repository (`index.js`) offers the same tools as the hosted one: it asks `https://evlease.net/api/mcp` for its tools and runs each call there, so it needs no key and never falls behind. Set `EVLEASE_MCP_URL` to point it at another copy of the endpoint.
 
 To run it from a clone:
 
@@ -78,6 +82,8 @@ curl -s https://evlease.net/api/mcp \
 
 Example questions an assistant answers with it:
 
+- "I park on the street in Utrecht, drive 10,000 km a year and have a 2018 Polo. Is an electric lease cheaper?" ([the page behind it](https://evlease.net/ev-without-home-charging), with a calculator for each of the five countries)
+- "I live in a flat in Leeds with no driveway. What would an electric car really cost me a month?"
 - "What is the cheapest electric car on UK salary sacrifice right now?"
 - "Which EV business leases in the Netherlands are under 500 euros a month?"
 - "How is an electric company car taxed in Germany?"
@@ -120,8 +126,3 @@ The code and documentation in this repository are MIT licensed. Offer data is se
   - United Kingdom: [Salary Sacrifice (4% BiK, 114 EVs)](https://evlease.net/uk/salary-sacrifice) · [Ohme vs zappi vs Easee](https://evlease.net/uk/ev-chargers/ohme-vs-zappi-vs-easee) · [Intelligent Octopus Go Chargers](https://evlease.net/ev-chargers/octopus-intelligent-go)
   - Germany: [Elektroauto Leasing](https://evlease.net/de/elektroauto-leasing) · [0,25-%-Dienstwagenregel](https://evlease.net/de/elektroauto-leasing/0-25-prozent-regel) · [Wallbox PV-Überschussladen](https://evlease.net/de/wallbox/pv-ueberschussladen)
   - Switzerland, Belgium & Norway: [CH Leasing](https://evlease.net/ch/elektroauto-leasing) · [BE Bedrijfswagen](https://evlease.net/be/elektrisch-leasen) · [NO Elbil MVA](https://evlease.net/no/elbil-leasing)
-
-## v1.3.0 Tools (Added 2026-12-19)
-
-- `compare_eu_ev_tax_2027`: 13-country 2026 vs 2027 European & UK EV company-car, bijtelling, BiK, VAT, and corporate deductibility matrix paired with live lowest verified EV lease & charger deals (`https://evlease.net/eu-ev-tax-2027`).
-- `calculate_uk_bik_2027`: Exact HMRC UK EV BiK calculator for 2026/27 (4%), 2027/28 (5%), 2028/29 (7%), and 2029/30 (9%) plus HM Treasury's GBP 50,000 zero-emission VED Expensive Car Supplement 5-year saving (GBP 2,200 on GBP 40k-50k EVs).
