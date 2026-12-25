@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "net.evlease/ev-lease-offers",
   "title": "EVLease.net: EV lease, salary sacrifice & charger offers",
-  "description": "EV lease, quote check, EV rental, UK salary sacrifice, 2027 EU tax & charger prices in 14 markets",
-  "version": "1.7.0",
+  "description": "EV leases (51 US states, UK 4% BiK, EU), quote check, EV insurance rules, 15+ charger codes & rentals",
+  "version": "1.8.0",
   "websiteUrl": "https://evlease.net",
   "remotes": [
     {
