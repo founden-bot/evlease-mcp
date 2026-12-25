@@ -19,6 +19,8 @@ The data behind it is the same catalog [EVLease.net](https://evlease.net) shows:
 |------|--------------|-----------|
 | `ev_without_home_charging` | For someone who parks on the street or in a shared garage: what the car they drive now costs a month, everything counted, against every electric lease open today charged at public prices, and a yes, close or no | `country` (required: NL, UK, DE, CH, US), `distance_per_year`, `distance_unit`, `current_car`, `price_per_kwh`, `charge_at`, `place` (a Dutch postcode, a US state, a German city, a Swiss canton) and more |
 | `check_lease_offer` | A lease offer someone was given: its real monthly cost, how it ranks among the open offers of its country and which cost less | `country`, the offer's monthly payment, term, distance and upfront payment |
+| `ev_for_paid_driving` | For Uber, Bolt, Lyft, private hire (PCO/TLC/VTC) and taxi drivers: electric cars allowed for paid passenger work with hire-and-reward insurance and charging counted | `country` (UK, US, NL, FR, DE + 9 EU answers), `place`, `distance_per_year`, `current_car`, `charge_at` |
+| `search_ev_rentals` | Real read electric car rental prices, deposits, damage excess, excess cover, and EV-vs-petrol trip math across 9 domestic markets and 8 international travel destinations | `country` (UK, US, DE, AT, CH, NL, FR, ES, IT, NO, IS, SE, PT), `city`, `duration` (`day`, `weekend`, `week`, `weeks2`, `month`), `abroad`, `reader_region` |
 | `search_ev_offers` | Offers ordered by lowest effective monthly cost | `country` (UK, US, NL, DE, FR, BE, NO, SE, DK, ES, IT, AT, CH, IE), `finance_type` (`business-lease`, `private-lease`, `salary-sacrifice`, `ev-loan`, `ev-charger`), `model` (e.g. `tesla model 3`), `max_monthly` (local currency), `limit` (1 to 25) |
 | `list_ev_models` | EV models with their lowest monthly price | `make`, `country`, `limit` (1 to 50) |
 | `get_ev_tax_rules` | A country's EV company-car tax rule (UK Benefit-in-Kind, Dutch bijtelling, German 0.25% rule, Belgian VAA and more) | `country` (required) |
@@ -88,6 +90,8 @@ Example questions an assistant answers with it:
 - "Which EV business leases in the Netherlands are under 500 euros a month?"
 - "How is an electric company car taxed in Germany?"
 - "What does a 40A home EV charger cost in the US?"
+- "How much does it cost to rent an electric car in Norway or London for a week?"
+- "Which electric cars can I drive for Uber in London or Amsterdam?"
 
 ## Data API
 
