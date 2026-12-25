@@ -2,9 +2,30 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "net.evlease/ev-lease-offers",
   "title": "EVLease.net: EV lease, salary sacrifice & charger offers",
-  "description": "EV leases (51 US states, UK 4% BiK, EU), quote check, EV insurance rules, 15+ charger codes & rentals",
-  "version": "1.8.0",
+  "description": "EV leases (US/UK/EU), Jan 2027 tax & L2 charger bundle calc, used EV SoH, insurance & 15+ codes",
+  "version": "1.10.0",
   "websiteUrl": "https://evlease.net",
+  "repository": {
+    "url": "https://github.com/founden-bot/evlease-mcp",
+    "source": "github",
+    "id": "1494039251"
+  },
+  "icons": [
+    {
+      "src": "https://evlease.net/apple-icon",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://evlease.net/brand/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
