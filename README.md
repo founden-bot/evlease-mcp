@@ -135,3 +135,10 @@ The code and documentation in this repository are MIT licensed. Offer data is se
   - United Kingdom: [Salary Sacrifice (4% BiK, 114 EVs)](https://evlease.net/uk/salary-sacrifice) · [Ohme vs zappi vs Easee](https://evlease.net/uk/ev-chargers/ohme-vs-zappi-vs-easee) · [Intelligent Octopus Go Chargers](https://evlease.net/ev-chargers/octopus-intelligent-go)
   - Germany: [Elektroauto Leasing](https://evlease.net/de/elektroauto-leasing) · [0,25-%-Dienstwagenregel](https://evlease.net/de/elektroauto-leasing/0-25-prozent-regel) · [Wallbox PV-Überschussladen](https://evlease.net/de/wallbox/pv-ueberschussladen)
   - Switzerland, Belgium & Norway: [CH Leasing](https://evlease.net/ch/elektroauto-leasing) · [BE Bedrijfswagen](https://evlease.net/be/elektrisch-leasen) · [NO Elbil MVA](https://evlease.net/no/elbil-leasing)
+
+## Open 2027 EV Lease & Tax Benchmark Pack (CC BY 4.0)
+
+- **Open 2027 Benchmark Hub (UK, NL & US):** https://evlease.net/benchmarks/2027
+- **Canonical Machine-Readable Facts Pack:** https://evlease.net/facts.json
+- **Model Markdown Tables:** [Master 2027](https://evlease.net/data/2027-ev-lease-benchmarks.md) · [UK 4%→5% BiK](https://evlease.net/data/uk-2027-ev-bik-benchmarks.md) · [NL 18%→20% Bijtelling](https://evlease.net/data/nl-2027-ev-bijtelling-benchmarks.md) · [US Maker Leases & 51-State Rebates](https://evlease.net/data/us-2027-ev-lease-rebate-benchmarks.md)
+- **Zenodo DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.25643842
