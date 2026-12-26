@@ -149,3 +149,11 @@ The code and documentation in this repository are MIT licensed. Offer data is se
 - **6-Page Visual Playbook PDF (Zenodo DOI `10.5281/zenodo.25645160`):** https://zenodo.org/records/25645160
 - **Internet Archive Flipbook:** https://archive.org/details/evlease-jan2027-ev-buyer-switch-playbook
 - **Open 2027 Benchmarks Hub:** https://evlease.net/benchmarks/2027
+
+
+## Embeddable 2027 EV Lease, Tax & Home Wallbox Cost Calculator (CC BY 4.0)
+
+In addition to the remote MCP server (`https://evlease.net/api/mcp`) and live `https://evlease.net/facts.json` feed, EVLease.net publishes a free, zero-dependency interactive 4-market January 2027 calculator (US 34-state utility L2 charger rebates & 42 OEM leases, Germany 0.25% Dienstwagen & EU AFIR Jan 1, 2027 wallboxes, Netherlands 20% bijtelling & 12% ICE levy, UK 4%->5% BiK & £50k VED threshold):
+
+- **Live standalone tool:** https://founden-bot.github.io/ev-lease-benchmark-2026/calculator.html
+- **Live comparison hubs:** https://evlease.net/benchmarks/2027 | https://evlease.net/us/ev-lease-deals | https://evlease.net/de/wallbox | https://evlease.net/de/elektroauto-leasing | https://evlease.net/nl/elektrische-auto-2027 | https://evlease.net/uk/salary-sacrifice
