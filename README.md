@@ -142,3 +142,10 @@ The code and documentation in this repository are MIT licensed. Offer data is se
 - **Canonical Machine-Readable Facts Pack:** https://evlease.net/facts.json
 - **Model Markdown Tables:** [Master 2027](https://evlease.net/data/2027-ev-lease-benchmarks.md) · [UK 4%→5% BiK](https://evlease.net/data/uk-2027-ev-bik-benchmarks.md) · [NL 18%→20% Bijtelling](https://evlease.net/data/nl-2027-ev-bijtelling-benchmarks.md) · [US Maker Leases & 51-State Rebates](https://evlease.net/data/us-2027-ev-lease-rebate-benchmarks.md)
 - **Zenodo DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.25643842
+
+## January 2027 EV Buyer-Switch Visual Decision Cards & Playbook
+
+- **Visual Cards Gallery (NL, UK, DE & US):** https://founden-bot.github.io/ev-lease-benchmark-2026/cards/jan2027/
+- **6-Page Visual Playbook PDF (Zenodo DOI `10.5281/zenodo.25645160`):** https://zenodo.org/records/25645160
+- **Internet Archive Flipbook:** https://archive.org/details/evlease-jan2027-ev-buyer-switch-playbook
+- **Open 2027 Benchmarks Hub:** https://evlease.net/benchmarks/2027
