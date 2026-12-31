@@ -2,7 +2,7 @@
 
 A free, read-only remote [Model Context Protocol](https://modelcontextprotocol.io) server for live electric car finance offers in 14 countries: business and private EV leases, UK salary sacrifice schemes, EV loans and home EV chargers, plus each country's EV company-car tax rule.
 
-- **Endpoint:** `https://evlease.net/api/mcp` or `https://evlease.net/mcp` (Streamable HTTP, v1.10.0)
+- **Endpoint:** `https://evlease.net/api/mcp` or `https://evlease.net/mcp` (Streamable HTTP, v1.11.0)
 - **Authentication:** none
 - **Official MCP Registry:** `net.evlease/ev-lease-offers`
 - **Website:** [evlease.net](https://evlease.net)
@@ -17,6 +17,7 @@ The data behind it is the same catalog [EVLease.net](https://evlease.net) shows:
 
 | Tool | What it does | Arguments |
 |------|--------------|-----------|
+| `compare_ev_leases` | Live DE, NL, UK & US EV lease comparator filtering by monthly cost, EV Database real-world range (km/miles), buyer type, model, and US state, computing 2027 tax/incentive net monthly costs (DE BAFA €3k–€6k & 0.25% Dienstwagen + THG; NL 20% bijtelling & 12% ICE levy; UK 4%→5% BiK + Electric Car Grant; US state EV lease & utility L2 rebates) and returning tracked EVLease.net offer-review pages | `country` (`DE`, `NL`, `UK`, `US`, `ALL`), `buyer_type`, `model`, `max_monthly`, `min_range_km`, `min_range_miles`, `term_months`, `state` (US), `tax_band`, `household_income_eur`, `sort_by`, `limit` |
 | `calculate_2027_ev_bundle` | January 1, 2027 EV total monthly cost & home-charger bundle calculator across UK (4%→5% BiK, £50k VED cap, 7p/kWh tariff, SME Employer NI), Netherlands (20% bijtelling, 12% ICE pseudo-eindheffing, tax-free ERE cashback), and all 51 US states (state EV lease + 34-state utility L2 rebates) | `market` (`UK`, `NL`, `US`), `state` (US), `vehicle_price`, `monthly_lease`, `term_months`, `tax_band`, `annual_distance`, `include_charger` |
 | `ev_without_home_charging` | For someone who parks on the street or in a shared garage: what the car they drive now costs a month, everything counted, against every electric lease open today charged at public prices, and a yes, close or no | `country` (required: NL, UK, DE, CH, US), `distance_per_year`, `distance_unit`, `current_car`, `price_per_kwh`, `charge_at`, `place` (a Dutch postcode, a US state, a German city, a Swiss canton) and more |
 | `check_lease_offer` | A lease offer someone was given: its real monthly cost, how it ranks among the open offers of its country and which cost less | `country`, the offer's monthly payment, term, distance and upfront payment |
